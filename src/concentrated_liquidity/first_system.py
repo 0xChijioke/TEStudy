@@ -2,6 +2,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 
+import utils.transport
+import utils.session
 class LiquidityPool:
     def __init__(self, x0, y0, A):
         self.x0 = x0
